@@ -1,0 +1,24 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 7447f0296a52a274295eab7633192934, type: 3}
+  m_Name: N_Passive_ShieldMastery
+  m_EditorClassIdentifier: 
+  nodeId: N_Passive_ShieldMastery
+  displayName: 盾术精通
+  description: 盾系战斗基础。释放操作：被动节点，解锁后常驻生效。
+  defaultUnlocked: 0
+  defaultEquipped: 1
+  prerequisites: []
+  unlockedSkills: []
+  unlockedLightCombos: []
+  passiveRuntimeTags: []
+  unlockedBranchOptions: []

@@ -1,0 +1,25 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: a2f81eb1b9b8dba4fb218ae4e80b37f4, type: 3}
+  m_Name: New Audio Cue SO
+  m_EditorClassIdentifier: 
+  clips:
+  - {fileID: 8300000, guid: 8f67fb2557ed1404dad06d424f87537a, type: 3}
+  - {fileID: 8300000, guid: a048e57705d54e448967fd41f11de6f3, type: 3}
+  - {fileID: 8300000, guid: e7754f9f5f738fd49bb45d698b7f9777, type: 3}
+  randomizeClip: 1
+  loop: 0
+  minInterval: 0
+  volume: 1
+  volumeRange: {x: 1, y: 1}
+  pitchRange: {x: 1, y: 1}
+  spatialBlend: 0

@@ -1,0 +1,59 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 4c643f290ebe4d2491cb8c501d3f4a9f, type: 3}
+  m_Name: ASD_Summon_Projectile_FireBall
+  m_EditorClassIdentifier: 
+  prototypePrefab: {fileID: 5697380867565661763, guid: d753402c83f7cb842830b1a6f46032ac, type: 3}
+  animatorController: {fileID: 22100000, guid: 7c88123d19fc88d459dca2554631e2f8, type: 2}
+  animatorSpeed: 1
+  attackData:
+    damage: 10
+    hitstun: 0
+    impactPower: 0
+    damageType: 1
+    guardDamage: 0
+    knockbackProfile: {fileID: 11400000, guid: 0f1a54055d2f9f945b4b8f38b31b7079, type: 2}
+    unblockable: 0
+    unparryable: 0
+    disableCritical: 0
+    statusType: 0
+    statusBuildUp: 0
+    elementalEffects:
+    - elementType: 0
+      burnDamagePerTick: 2.5
+      burnTickInterval: 0.5
+      burnDuration: 2
+      shockBuildUp: 0
+      shockTriggerDamage: 0
+      frostBuildUp: 0
+    hitstop: 0
+    cameraShakePower: 0.5
+    impactFxPrefab: {fileID: 4759043470091276568, guid: fb272975b3df4544b9e054a19ec69179, type: 3}
+    impactFxOffset: {x: 0, y: 0}
+    impactFxRandomOffsetRange: {x: 0.5, y: 0.5}
+    impactFxAngleJitter: 60
+    hitAudioClip: {fileID: 8300000, guid: 3b5a85125101ba648b5fa5b4127b29be, type: 3}
+  motionMode: 1
+  speed: 16
+  lifetime: 2
+  useRigidbody: 1
+  returnOnAnyHit: 1
+  deactivateOnSuccessfulHit: 1
+  useHitMask: 1
+  hitMask:
+    serializedVersion: 2
+    m_Bits: 2184
+  faceDirectionByScaleX: 0
+  impactFxPrefab: {fileID: 0}
+  scale: {x: 1, y: 1, z: 1}
+  overrideTint: 0
+  tint: {r: 1, g: 1, b: 1, a: 1}

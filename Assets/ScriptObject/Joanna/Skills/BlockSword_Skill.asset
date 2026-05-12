@@ -1,0 +1,26 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 43a5bf537118f4e4e93353fb3fd6011d, type: 3}
+  m_Name: BlockSword_Skill
+  m_EditorClassIdentifier: 
+  skillId: BlockSword_Skill
+  description: "\u5251\u62DB\u67B6\nparry\u6210\u529F\u53EF\u4EE5\u84C4\u529B\u653B\u51FB"
+  action: {fileID: 11400000, guid: 257b628e0ea906b4daebd0e1599bd1f7, type: 2}
+  combo: {fileID: 0}
+  starterNode: {fileID: 0}
+  groundAttackStarterNode: {fileID: 0}
+  airAttackStarterNode: {fileID: 0}
+  features:
+  - {fileID: 11400000, guid: dca4cc03649ef284a97a00b6b91fa32d, type: 2}
+  groundAttackCombo: {fileID: 0}
+  airAttackCombo: {fileID: 0}
+  attackOverridePriority: 0

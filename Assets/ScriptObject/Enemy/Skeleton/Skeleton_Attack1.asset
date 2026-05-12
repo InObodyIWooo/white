@@ -1,0 +1,58 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 468670e269ffbc34ab2abcfd99d46a33, type: 3}
+  m_Name: Skeleton_Attack1
+  m_EditorClassIdentifier: 
+  attackId: EnemyAttack
+  animationId: 1
+  mode: 0
+  cooldown: 1
+  minRange: 0
+  maxRange: 1
+  weight: 1
+  requireLineOfSight: 0
+  lockMovement: 1
+  faceTargetDuringAttack: 1
+  moveSpeedDuringWindup: 0
+  staggerResistanceBonus: 3
+  attackData:
+    damage: 12
+    hitstun: 0.3
+    impactPower: 6
+    damageType: 0
+    guardDamage: 12
+    knockbackProfile: {fileID: 11400000, guid: 06c56f0f450189341b6e4decba2474ed, type: 2}
+    unblockable: 0
+    unparryable: 0
+    disableCritical: 0
+    statusType: 0
+    statusBuildUp: 0
+    elementalEffects: []
+    hitstop: 0
+    cameraShakePower: 1
+    impactFxPrefab: {fileID: 0}
+    impactFxOffset: {x: 0, y: 0}
+    impactFxRandomOffsetRange: {x: 0, y: 0}
+    impactFxAngleJitter: 0
+    hitAudioClip: {fileID: 0}
+  meleeHitboxId: default
+  meleeActiveTime: 0.01
+  meleeWindowByAnimationEvents: 1
+  meleeUseFacing: 1
+  meleeUseDirectionOverride: 0
+  meleeDirection: {x: 1, y: 0}
+  projectileEmitterId: default
+  projectileAimAtTarget: 1
+  projectileUseFacing: 1
+  projectileDirection: {x: 1, y: 0}
+  projectileSpeedOverride: -1
+  projectileLifetimeOverride: -1

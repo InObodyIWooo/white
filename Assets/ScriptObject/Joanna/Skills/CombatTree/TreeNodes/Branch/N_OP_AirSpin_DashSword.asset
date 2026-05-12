@@ -1,0 +1,25 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 7447f0296a52a274295eab7633192934, type: 3}
+  m_Name: N_OP_AirSpin_DashSword
+  m_EditorClassIdentifier: 
+  nodeId: N_OP_AirSpin_DashSword
+  displayName: 剑冲刺派生
+  description: 解锁腾空旋风斩后的剑冲刺。释放操作：腾空旋风斩阶段按攻击键触发剑冲刺。
+  defaultUnlocked: 0
+  prerequisites:
+  - {fileID: 11400000, guid: d08cd08c4a49b30478ad1ebce02380a4, type: 2}
+  unlockedSkills: []
+  unlockedLightCombos: []
+  passiveRuntimeTags: []
+  unlockedBranchOptions:
+  - {fileID: 11400000, guid: 9ac136262f786a643b80d7f82db4d9bd, type: 2}

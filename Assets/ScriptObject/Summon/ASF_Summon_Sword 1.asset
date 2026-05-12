@@ -1,0 +1,40 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 6f7cf8e2a3444d55b6b5cd1d6546028f, type: 3}
+  m_Name: ASF_Summon_Sword 1
+  m_EditorClassIdentifier: 
+  priority: 0
+  trigger:
+    triggerEvent: 1
+    actions: []
+    requiredActionTags: 
+    requiredPhaseIndex: -1
+  allowDerivedHitTrigger: 0
+  definition: {fileID: 11400000, guid: 031f915a57c1235459840f5b60fad2e2, type: 2}
+  spawnTransform:
+    originMode: 0
+    localOffset: {x: 1, y: -1}
+    randomOffsetRange: {x: 0, y: 0}
+    mirrorOffsetByFacing: 1
+    directionMode: 3
+    customDirection: {x: 0, y: 0}
+    alignRotationToDirection: 0
+    rotationOffset: 0
+    randomAngleJitter: 0
+  burst:
+    count: 4
+    mirrorSpawn: 0
+    interval: 0.13
+    spreadAngle: 0
+    spacing: {x: 2, y: 0}
+    mirrorSpacingByFacing: 1
+  poolPrewarmCount: 0

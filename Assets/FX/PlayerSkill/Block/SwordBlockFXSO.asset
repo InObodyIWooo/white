@@ -1,0 +1,26 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 226b6f2e02df2df46a372ee8c8dc43e6, type: 3}
+  m_Name: SwordBlockFXSO
+  m_EditorClassIdentifier: 
+  hitFx:
+    prefab: {fileID: 0}
+    spawnMode: 0
+    anchor: 0
+  blockFx:
+    prefab: {fileID: 1074165493254312332, guid: 2875b645b8c2a5043a8b341b8922de4b, type: 3}
+    spawnMode: 2
+    anchor: 1
+  parryFx:
+    prefab: {fileID: 1074165493254312332, guid: a55c8e970ad5a0548ac3c297e8643d50, type: 3}
+    spawnMode: 2
+    anchor: 2

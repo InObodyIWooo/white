@@ -1,0 +1,25 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 43a5bf537118f4e4e93353fb3fd6011d, type: 3}
+  m_Name: UpAttack_Skill
+  m_EditorClassIdentifier: 
+  skillId: UpAttack
+  description: 
+  action: {fileID: 11400000, guid: 7347cc4ee6e28ef47af08bcdab86ac73, type: 2}
+  combo: {fileID: 0}
+  starterNode: {fileID: 11400000, guid: 9131fea3b30df9546b293f090f528238, type: 2}
+  groundAttackStarterNode: {fileID: 0}
+  airAttackStarterNode: {fileID: 0}
+  features: []
+  groundAttackCombo: {fileID: 0}
+  airAttackCombo: {fileID: 0}
+  attackOverridePriority: 1

@@ -1,0 +1,31 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: a64786af7aa3c604489041ca87745645, type: 3}
+  m_Name: Card_Skill_ChargeUpLightAttack
+  m_EditorClassIdentifier: 
+  cardId: skill_charge_up_light_attack
+  displayName: Charge Up Light Attack
+  description: Air spin skill card from N_Skill_ChargeUpLightAttack.
+  kind: 0
+  linkedNodes:
+  - {fileID: 11400000, guid: d08cd08c4a49b30478ad1ebce02380a4, type: 2}
+  deriveCards:
+  - {fileID: 11400000, guid: 535a6d30bccb48079f459830e1e4e856, type: 2}
+  - {fileID: 11400000, guid: b896065b4c694ec7a7643cf6ab406829, type: 2}
+  affixSlotCount: 4
+  baseEntries:
+  - {fileID: 11400000, guid: 9729407716293d848ab93de34b1dc36a, type: 2}
+  availableEntries: []
+  icon: {fileID: 21300000, guid: ac9ab3fd84646fc4698a35449699c1f4, type: 3}
+  cardSprite: {fileID: 21300000, guid: 17df570936a7bae4caa864bbba4eac64, type: 3}
+  backSprite: {fileID: 21300000, guid: 179932cf1ce22274d8320e1b95e8ad28, type: 3}
+  revealAnimatorController: {fileID: 22100000, guid: bda3b1ea5cab53a44b48f6366baf9bef, type: 2}

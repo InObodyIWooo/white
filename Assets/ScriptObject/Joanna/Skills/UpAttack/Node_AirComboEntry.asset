@@ -1,0 +1,30 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 2c000d1c6f69a6c4cb3decc59e0493a7, type: 3}
+  m_Name: Node_AirComboEntry
+  m_EditorClassIdentifier: 
+  nodeId: Node
+  description: 
+  action: {fileID: 0}
+  combo: {fileID: 11400000, guid: 4a763c93433d4c4448e34304e6e9ccd4, type: 2}
+  comboEntryIndex: -1
+  transitions: []
+  consumeStarterCommand: 1
+  starterDirection: 0
+  isStarter: 0
+  starterCommand: 1
+  starterSlot: -1
+  starterPriority: 0
+  allowStarterInCombat: 0
+  useStarterConditionOverride: 0
+  starterCondition: 0
+  ownerSkill: {fileID: 0}

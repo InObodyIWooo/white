@@ -1,0 +1,136 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 264cf3a114b79da4580cd41d052dd03b, type: 3}
+  m_Name: Combo_1_1_Action
+  m_EditorClassIdentifier: 
+  actionId: Combo_1_1
+  description: 
+  actionType: 0
+  attackKind: 0
+  animationId: 1
+  tags: 00000000
+  allowChain: 1
+  staggerResistance: 2
+  condition: 1
+  inputDirection: 0
+  startRequirements: []
+  startTransactions: []
+  baseEntries: []
+  availableEntries:
+  - {fileID: 11400000, guid: ed462b6cc3bcdb345bd9b583be29602b, type: 2}
+  phases:
+  - phaseId: Phase
+    tags: 
+    sustainMode: 0
+    sustainDuration: 0
+    onReleasePhase: -1
+    onTimeoutPhase: -1
+    onFullChargePhase: -1
+    defaultPhase: -1
+    requestEndIfNoTarget: 1
+    endEventFallbackTime: 0
+    enterRequirements: []
+    enterTransactions: []
+    sustainTransactions: []
+    baseEntries: []
+    availableEntries: []
+    moveMode: 1
+    moveApplyMode: 0
+    moveVelocity: {x: 1, y: 0}
+    moveDuration: 0
+    moveUseFacing: 1
+    moveUseWindowEvents: 1
+    impulseXMode: 0
+    useMoveCurve: 1
+    moveCurveX:
+      serializedVersion: 2
+      m_Curve:
+      - serializedVersion: 3
+        time: 0
+        value: 1
+        inSlope: 2
+        outSlope: 2
+        tangentMode: 34
+        weightedMode: 0
+        inWeight: 0
+        outWeight: 0.33333334
+      - serializedVersion: 3
+        time: 0.5
+        value: 2
+        inSlope: 0
+        outSlope: 0
+        tangentMode: 34
+        weightedMode: 0
+        inWeight: 0.33333334
+        outWeight: 0.33333334
+      - serializedVersion: 3
+        time: 1
+        value: 1
+        inSlope: -2
+        outSlope: -2
+        tangentMode: 34
+        weightedMode: 0
+        inWeight: 0.33333334
+        outWeight: 0
+      m_PreInfinity: 2
+      m_PostInfinity: 2
+      m_RotationOrder: 4
+    moveCurveY:
+      serializedVersion: 2
+      m_Curve:
+      - serializedVersion: 3
+        time: 0
+        value: 1
+        inSlope: 0
+        outSlope: 0
+        tangentMode: 0
+        weightedMode: 0
+        inWeight: 0
+        outWeight: 0
+      - serializedVersion: 3
+        time: 1
+        value: 1
+        inSlope: 0
+        outSlope: 0
+        tangentMode: 0
+        weightedMode: 0
+        inWeight: 0
+        outWeight: 0
+      m_PreInfinity: 2
+      m_PostInfinity: 2
+      m_RotationOrder: 4
+    moveCurveDuration: 0
+    attackData:
+      damage: 10
+      hitstun: 0.18
+      impactPower: 4
+      damageType: 0
+      guardDamage: 0
+      knockbackProfile: {fileID: 11400000, guid: f7d606f450a30b44dab3b19dbf322437, type: 2}
+      unblockable: 0
+      unparryable: 0
+      disableCritical: 0
+      statusType: 0
+      statusBuildUp: 0
+      elementalEffects: []
+      hitstop: 0.01
+      cameraShakePower: 0.5
+      impactFxPrefab: {fileID: 5964711458130204607, guid: f76fbf671864ca54593853ef50982818, type: 3}
+      impactFxOffset: {x: 0, y: 0}
+      impactFxRandomOffsetRange: {x: 0.2, y: 0.2}
+      impactFxAngleJitter: 30
+      hitAudioClip: {fileID: 0}
+    startAudioClip: {fileID: 0}
+    sustainAudioClip: {fileID: 0}
+  startAudioClip: {fileID: 8300000, guid: d6111d9d031c6de4e9a32c04f9a79d2f, type: 3}
+  staminaCost: 0
+  cooldown: 0

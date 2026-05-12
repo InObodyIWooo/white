@@ -1,0 +1,30 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 48596b7b8c04aa24f84c545953b9a667, type: 3}
+  m_Name: New Combat Entry SO 8
+  m_EditorClassIdentifier: 
+  entryId: Entry9
+  description: 
+  sourceKind: 4
+  scope:
+    kind: 5
+    skillId: 
+    skillSlot: 0
+    actionId: 
+    tag: 0
+  statModifiers: []
+  elementalEffects: []
+  grantedSkillFeatures:
+  - {fileID: 11400000, guid: 1728aea0bffa3cf45b2a841def1bd73f, type: 2}
+  - {fileID: 11400000, guid: ccd04d5f2a8c57f4384abe085400a021, type: 2}
+  - {fileID: 11400000, guid: deef500938a3f554f840b9c6c501722b, type: 2}
+  grantedTraits: []

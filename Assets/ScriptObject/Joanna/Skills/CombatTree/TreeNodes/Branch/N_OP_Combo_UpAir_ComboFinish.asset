@@ -1,0 +1,25 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 7447f0296a52a274295eab7633192934, type: 3}
+  m_Name: N_OP_Combo_UpAir_ComboFinish
+  m_EditorClassIdentifier: 
+  nodeId: N_OP_Combo_UpAir_ComboFinish
+  displayName: 落地斩派生
+  description: 解锁空中连段落地终结。释放操作：空中连段中按下方向加攻击键触发下坠终结。
+  defaultUnlocked: 0
+  prerequisites:
+  - {fileID: 11400000, guid: 8b44fe669c41ac74d8059a69d6b87d5b, type: 2}
+  unlockedSkills: []
+  unlockedLightCombos: []
+  passiveRuntimeTags: []
+  unlockedBranchOptions:
+  - {fileID: 11400000, guid: c94b9cf2fc8601e4d9cd9b77059eab07, type: 2}

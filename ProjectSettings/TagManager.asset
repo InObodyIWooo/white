@@ -1,0 +1,56 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!78 &1
+TagManager:
+  serializedVersion: 2
+  tags:
+  - Enemy
+  layers:
+  - Default
+  - TransparentFX
+  - Ignore Raycast
+  - Ground
+  - Water
+  - UI
+  - OneWay
+  - Wall
+  - PlayerBody
+  - EnemyBody
+  - PlayerHitbox
+  - EnemyHurtbox
+  - EnemyHitbox
+  - PlayerHurtbox
+  - Interactable
+  - Hazard
+  - ProjectilePlayer
+  - ProjectileEnemy
+  - NoPlayerCollision
+  - 
+  - 
+  - 
+  - 
+  - 
+  - 
+  - 
+  - 
+  - 
+  - 
+  - 
+  - 
+  - 
+  m_SortingLayers:
+  - name: BackGround
+    uniqueID: 6789459
+    locked: 0
+  - name: ForeGround
+    uniqueID: 719973853
+    locked: 0
+  - name: Enemy
+    uniqueID: 535964473
+    locked: 0
+  - name: Player
+    uniqueID: 1915876253
+    locked: 0
+  - name: Default
+    uniqueID: 0
+    locked: 0

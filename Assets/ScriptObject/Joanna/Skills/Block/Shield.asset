@@ -1,0 +1,31 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: e5f079284a58c1540b4053f073b41695, type: 3}
+  m_Name: Shield
+  m_EditorClassIdentifier: 
+  requireFront: 1
+  blockDamageMultiplier: 0.1
+  blockHitstunMultiplier: 1
+  blockImpactMultiplier: 1
+  blockKnockbackMultiplier: 1
+  blockHitstopMultiplier: 0
+  blockCameraShakeMultiplier: 0.5
+  blockGuardDamageMultiplier: 1
+  parryDamageMultiplier: 0
+  parryHitstunMultiplier: 0
+  parryImpactMultiplier: 0
+  parryKnockbackMultiplier: 2
+  parryHitstopMultiplier: 2
+  parryCameraShakeMultiplier: 2
+  parryCounterHitstun: 1
+  parryGuardDamageMultiplier: 0
+  guardBreakHitstun: 0.4

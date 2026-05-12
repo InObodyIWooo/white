@@ -1,0 +1,40 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 4a3d523b7aa823b4694c6428fed1b88a, type: 3}
+  m_Name: CombatDamageNumberProfileSO
+  m_EditorClassIdentifier: 
+  style:
+    font: {fileID: 11400000, guid: 7600c90350e525145b0dd8029ef1803b, type: 2}
+    fontMaterial: {fileID: 0}
+    fontSize: 3
+    sortingLayerName: Default
+    sortingOrder: 500
+    spawnOffset: {x: 0, y: 1}
+    randomOffsetRange: {x: 0.2, y: 0.3}
+    horizontalVelocityRange: {x: -3, y: 3}
+    verticalVelocityRange: {x: 1, y: 3}
+    angularVelocityRange: {x: -70, y: 70}
+    gravity: 7.5
+    horizontalDamping: 5
+    angularDamping: 8
+    lifetime: 0.8
+    fadeStartNormalized: 0.6
+    startScale: 0.75
+    peakScale: 1.2
+    endScale: 1
+    peakTimeNormalized: 0.2
+    criticalScaleMultiplier: 1.5
+    physicalColor: {r: 1, g: 0.97, b: 0.92, a: 1}
+    fireColor: {r: 1, g: 0.48, b: 0.18, a: 1}
+    thunderColor: {r: 1, g: 0.9101511, b: 0, a: 1}
+    iceColor: {r: 0.45, g: 0.86, b: 1, a: 1}
+    poisonColor: {r: 0.45, g: 1, b: 0.45, a: 1}

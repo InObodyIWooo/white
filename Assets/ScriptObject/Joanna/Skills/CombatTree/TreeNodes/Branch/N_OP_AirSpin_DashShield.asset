@@ -1,0 +1,26 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 7447f0296a52a274295eab7633192934, type: 3}
+  m_Name: N_OP_AirSpin_DashShield
+  m_EditorClassIdentifier: 
+  nodeId: N_OP_AirSpin_DashShield
+  displayName: 盾冲刺派生
+  description: 解锁腾空旋风斩后的盾冲刺。释放操作：腾空旋风斩阶段按攻击键触发盾冲刺。
+  defaultUnlocked: 0
+  prerequisites:
+  - {fileID: 11400000, guid: d08cd08c4a49b30478ad1ebce02380a4, type: 2}
+  - {fileID: 11400000, guid: 034a4e564d5094c4a83e164043eac327, type: 2}
+  unlockedSkills: []
+  unlockedLightCombos: []
+  passiveRuntimeTags: []
+  unlockedBranchOptions:
+  - {fileID: 11400000, guid: 22784ab99a155ce4aadf47bd5eca9cb8, type: 2}

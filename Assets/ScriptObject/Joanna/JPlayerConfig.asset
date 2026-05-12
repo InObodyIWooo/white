@@ -1,0 +1,51 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: abfe49bacbc468640bf45b038ebe4866, type: 3}
+  m_Name: JPlayerConfig
+  m_EditorClassIdentifier: 
+  walkSpeed: 3
+  acceleration: 40
+  deceleration: 60
+  runSpeed: 8
+  jumpHeight: 2.3
+  shortJumpHeightMul: 0.1
+  jumpHoldTime: 0.18
+  timeToApex: 0.34
+  coyoteTime: 0.3
+  jumpBufferTime: 0.02
+  maxJumpCount: 1
+  fallGravityMultiplier: 1.5
+  groundedLockTime: 0.02
+  jumpCutGravityMultiplier: 1.5
+  airAccel: 30
+  airDrag: 100
+  airAccelHeldMul: 0.65
+  airAccelReleaseMul: 1.4
+  dashDuration: 0.25
+  dashCooldown: 1
+  dashRequiredPermitId: Book.Locomotion.Dash
+  dashSpeed: 20
+  rollSpeed: 10
+  backstepVelocity: {x: 10, y: 5}
+  rollDuration: 0.5
+  rollCooldown: 1
+  crouchSpeed: 3
+  slideSpeed: 10
+  slideDuration: 0.5
+  slideCooldown: 1
+  wallSlideSpeed: 0.4
+  wallJumpHorizontalSpeed: 14
+  wallCoyoteTime: 2
+  wallDetachTime: 0.1
+  wallStickTime: 0.25
+  ledgeGrabOffset: {x: 0.45, y: -0.9}
+  ledgeClimbOffset: {x: 1.2, y: 1.8}

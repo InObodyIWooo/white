@@ -1,0 +1,38 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: c47022a863013de4ea6ecb0a97724f3f, type: 3}
+  m_Name: CombatTreeSO
+  m_EditorClassIdentifier: 
+  treeId: 'CT_Joanna_Main '
+  displayName: joanna.combat
+  description: 
+  alwaysUnlockedSkills: []
+  alwaysUnlockedLightCombos: []
+  alwaysActiveRuntimeTags: []
+  alwaysUnlockedBranchOptions: []
+  nodes:
+  - {fileID: 11400000, guid: 41942ec2c8b9245419b15cdae5029893, type: 2}
+  - {fileID: 11400000, guid: e0ef7a6920dacff4ca963c7a3d975b02, type: 2}
+  - {fileID: 11400000, guid: c56cc954e8c395e49ab4715fb2e2c3aa, type: 2}
+  - {fileID: 11400000, guid: 3e425ba41abec3a46bd7117be91a03a3, type: 2}
+  - {fileID: 11400000, guid: d08cd08c4a49b30478ad1ebce02380a4, type: 2}
+  - {fileID: 11400000, guid: 4f056f1fde21fd048a49a075bc244c9d, type: 2}
+  - {fileID: 11400000, guid: 665256ebac4be394cbf13370112ed954, type: 2}
+  - {fileID: 11400000, guid: 6650c4a510d6b054ebf1f5a31940b5e9, type: 2}
+  - {fileID: 11400000, guid: 0c7096fc25d7eea46866de37342e439a, type: 2}
+  - {fileID: 11400000, guid: e37afd6c289fe424180f4f0facc896ed, type: 2}
+  - {fileID: 11400000, guid: d769f9d39e0b9734b8860efcbaeec34c, type: 2}
+  - {fileID: 11400000, guid: 8b44fe669c41ac74d8059a69d6b87d5b, type: 2}
+  - {fileID: 11400000, guid: fa4a4921f37ad27418be3453f39917bc, type: 2}
+  - {fileID: 11400000, guid: e0e323ffd018ee649a471c209f751230, type: 2}
+  - {fileID: 11400000, guid: 034a4e564d5094c4a83e164043eac327, type: 2}
+  - {fileID: 11400000, guid: 872fd3cf857bd7a489967a4749d37075, type: 2}

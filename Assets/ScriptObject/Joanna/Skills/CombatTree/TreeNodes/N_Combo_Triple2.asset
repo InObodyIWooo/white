@@ -1,0 +1,25 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 7447f0296a52a274295eab7633192934, type: 3}
+  m_Name: N_Combo_Triple2
+  m_EditorClassIdentifier: 
+  nodeId: N_Combo_Triple2
+  displayName: 进阶三连
+  description: 解锁第二套地面三连击。释放操作：装备该连段后地面按攻击键触发，连段中继续按攻击键衔接后续段。
+  defaultUnlocked: 0
+  prerequisites:
+  - {fileID: 11400000, guid: 034a4e564d5094c4a83e164043eac327, type: 2}
+  unlockedSkills: []
+  unlockedLightCombos:
+  - {fileID: 11400000, guid: 52bafe1b77f6eca44ba40ed07c7f1e0b, type: 2}
+  passiveRuntimeTags: []
+  unlockedBranchOptions: []

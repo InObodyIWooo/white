@@ -1,0 +1,31 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 97313276a9f5fea4e839a9cf376c8686, type: 3}
+  m_Name: AirCombo_Main
+  m_EditorClassIdentifier: 
+  actions:
+  - {fileID: 11400000, guid: 8743973bedd6edd4ba3ab1045620c525, type: 2}
+  - {fileID: 11400000, guid: 41dc4c537f9cf8246bff2b5728c19a1e, type: 2}
+  allowHoldRepeat: 0
+  holdRepeatInitialDelay: 0.2
+  holdRepeatInterval: 0.12
+  graphTransitions:
+  - fromIndex: -1
+    transitions:
+    - {fileID: 11400000, guid: 2db1d20b6b86ef0479fe2a018f27730f, type: 2}
+  - fromIndex: 0
+    transitions:
+    - {fileID: 11400000, guid: 2db1d20b6b86ef0479fe2a018f27730f, type: 2}
+  - fromIndex: 1
+    transitions:
+    - {fileID: 11400000, guid: 8e97278b176e3c049a2a840aa0ce2f08, type: 2}
+  chainBufferTime: 0.4

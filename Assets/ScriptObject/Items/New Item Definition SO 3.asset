@@ -1,0 +1,34 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 042f7bb32e434314ca03df011219094e, type: 3}
+  m_Name: New Item Definition SO 3
+  m_EditorClassIdentifier: 
+  itemId: test4
+  displayName: test4
+  summary: accessory
+  detailedDescription: 
+  icon: {fileID: 1369857935, guid: 3b3ec1d16b66a5946b4cc1153c096a9a, type: 3}
+  qualityId: 3
+  category: 2
+  canUseFromInventory: 1
+  keepAfterUse: 0
+  canDiscard: 0
+  maxStackSize: 1
+  isUnique: 1
+  combatStatModifiers:
+  - statId: 2
+    operation: 0
+    value: 10
+  - statId: 0
+    operation: 0
+    value: 10
+  combatEntries: []

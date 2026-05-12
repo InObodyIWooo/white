@@ -1,0 +1,49 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: abfe49bacbc468640bf45b038ebe4866, type: 3}
+  m_Name: WPlayerConfig
+  m_EditorClassIdentifier: 
+  walkSpeed: 3
+  runSpeed: 8
+  acceleration: 25
+  deceleration: 30
+  jumpHeight: 2.3
+  shortJumpHeightMul: 0.1
+  jumpHoldTime: 0.2
+  timeToApex: 0.34
+  coyoteTime: 0.3
+  jumpBufferTime: 0.02
+  maxJumpCount: 1
+  fallGravityMultiplier: 1.5
+  groundedLockTime: 0.02
+  jumpCutGravityMultiplier: 1.5
+  airAccel: 40
+  airDrag: 50
+  airAccelHeldMul: 0.65
+  airAccelReleaseMul: 1.4
+  dashSpeed: 16
+  dashDuration: 0.2
+  dashCooldown: 1
+  rollSpeed: 10
+  rollDuration: 0.2
+  rollCooldown: 0.5
+  crouchSpeed: 3
+  slideSpeed: 10
+  slideDuration: 0.35
+  slideCooldown: 1
+  wallSlideSpeed: 0.1
+  wallJumpHorizontalSpeed: 10
+  wallCoyoteTime: 0.14
+  wallDetachTime: 0.1
+  wallStickTime: 0.18
+  ledgeGrabOffset: {x: -0.23, y: -1.94}
+  ledgeClimbOffset: {x: 0.66, y: 1.85}

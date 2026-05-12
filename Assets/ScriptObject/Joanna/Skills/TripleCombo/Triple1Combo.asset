@@ -1,0 +1,39 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 97313276a9f5fea4e839a9cf376c8686, type: 3}
+  m_Name: Triple1Combo
+  m_EditorClassIdentifier: 
+  actions:
+  - {fileID: 11400000, guid: 60fa1b33dec20e14ead6064644c6f832, type: 2}
+  - {fileID: 11400000, guid: edb456f241e8dfe46b3fb249472e304c, type: 2}
+  - {fileID: 11400000, guid: 2a6f571d28ea6664e9d6ffaa96da97b3, type: 2}
+  allowHoldRepeat: 1
+  holdRepeatInitialDelay: 0.2
+  holdRepeatInterval: 0.1
+  graphTransitions:
+  - fromIndex: -1
+    transitions:
+    - {fileID: 11400000, guid: aee96c0ad182b86498b0cf92f5d75204, type: 2}
+    - {fileID: 11400000, guid: 83c25898966024d4284e8446998b9798, type: 2}
+  - fromIndex: 0
+    transitions:
+    - {fileID: 11400000, guid: aee96c0ad182b86498b0cf92f5d75204, type: 2}
+    - {fileID: 11400000, guid: 83c25898966024d4284e8446998b9798, type: 2}
+  - fromIndex: 1
+    transitions:
+    - {fileID: 11400000, guid: aee96c0ad182b86498b0cf92f5d75204, type: 2}
+    - {fileID: 11400000, guid: 83c25898966024d4284e8446998b9798, type: 2}
+  - fromIndex: 2
+    transitions:
+    - {fileID: 11400000, guid: aee96c0ad182b86498b0cf92f5d75204, type: 2}
+    - {fileID: 11400000, guid: 83c25898966024d4284e8446998b9798, type: 2}
+  chainBufferTime: 0.5

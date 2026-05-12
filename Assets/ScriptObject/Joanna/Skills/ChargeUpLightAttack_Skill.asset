@@ -1,0 +1,25 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 43a5bf537118f4e4e93353fb3fd6011d, type: 3}
+  m_Name: ChargeUpLightAttack_Skill
+  m_EditorClassIdentifier: 
+  skillId: ChargeUpLightAttack
+  description: "\u817E\u7A7A\u65CB\u98CE\u65A9\n\u6D3E\u751F\uFF1A\u5251/\u76FE\u51B2\u523A\u653B\u51FB"
+  action: {fileID: 11400000, guid: 337ae6c88983b464e81ba7bfb21c8479, type: 2}
+  combo: {fileID: 0}
+  starterNode: {fileID: 11400000, guid: 3df3c6e4e7dd32246a3877ec92fe74a2, type: 2}
+  groundAttackStarterNode: {fileID: 0}
+  airAttackStarterNode: {fileID: 0}
+  features: []
+  groundAttackCombo: {fileID: 0}
+  airAttackCombo: {fileID: 0}
+  attackOverridePriority: 0

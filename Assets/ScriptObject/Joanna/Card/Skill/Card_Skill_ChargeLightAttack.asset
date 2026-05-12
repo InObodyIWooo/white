@@ -1,0 +1,29 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: a64786af7aa3c604489041ca87745645, type: 3}
+  m_Name: Card_Skill_ChargeLightAttack
+  m_EditorClassIdentifier: 
+  cardId: skill_charge_light_attack
+  displayName: Charge Light Attack
+  description: Spin skill card from N_Skill_ChargeLightAttack.
+  kind: 0
+  linkedNodes:
+  - {fileID: 11400000, guid: 3e425ba41abec3a46bd7117be91a03a3, type: 2}
+  deriveCards:
+  - {fileID: 11400000, guid: 2e0b8f3d2a054678b875eb0e09beecfc, type: 2}
+  affixSlotCount: 4
+  baseEntries: []
+  availableEntries: []
+  icon: {fileID: 21300000, guid: 0cf2585a5121b7d40915a6d97d7c7751, type: 3}
+  cardSprite: {fileID: 21300000, guid: 17df570936a7bae4caa864bbba4eac64, type: 3}
+  backSprite: {fileID: 21300000, guid: 179932cf1ce22274d8320e1b95e8ad28, type: 3}
+  revealAnimatorController: {fileID: 22100000, guid: bda3b1ea5cab53a44b48f6366baf9bef, type: 2}

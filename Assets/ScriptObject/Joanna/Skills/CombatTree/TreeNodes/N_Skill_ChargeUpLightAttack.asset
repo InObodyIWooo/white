@@ -1,0 +1,25 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 7447f0296a52a274295eab7633192934, type: 3}
+  m_Name: N_Skill_ChargeUpLightAttack
+  m_EditorClassIdentifier: 
+  nodeId: N_Skill_ChargeUpLightAttack
+  displayName: 腾空旋风斩
+  description: 释放腾空旋风斩并可派生冲刺攻击。释放操作：按住技能键蓄力，松开释放；派生开启后接按攻击键触发剑冲或盾冲。
+  defaultUnlocked: 0
+  prerequisites:
+  - {fileID: 11400000, guid: 872fd3cf857bd7a489967a4749d37075, type: 2}
+  unlockedSkills:
+  - {fileID: 11400000, guid: 47595d3e8c51e95458317fdb168b77b0, type: 2}
+  unlockedLightCombos: []
+  passiveRuntimeTags: []
+  unlockedBranchOptions: []

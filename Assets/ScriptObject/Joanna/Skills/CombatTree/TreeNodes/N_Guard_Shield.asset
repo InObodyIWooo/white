@@ -1,0 +1,25 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 7447f0296a52a274295eab7633192934, type: 3}
+  m_Name: N_Guard_Shield
+  m_EditorClassIdentifier: 
+  nodeId: N_Guard_Shield
+  displayName: 盾格挡
+  description: 解锁盾格挡与防反窗口。释放操作：装备到技能槽后长按技能键格挡，招架成功后在窗口内按攻击键反击。
+  defaultUnlocked: 0
+  prerequisites:
+  - {fileID: 11400000, guid: 034a4e564d5094c4a83e164043eac327, type: 2}
+  unlockedSkills:
+  - {fileID: 11400000, guid: 6345f75a01649f0498fce5eda9102cd8, type: 2}
+  unlockedLightCombos: []
+  passiveRuntimeTags: []
+  unlockedBranchOptions: []

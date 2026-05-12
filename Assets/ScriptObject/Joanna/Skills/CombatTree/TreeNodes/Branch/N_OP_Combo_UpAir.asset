@@ -1,0 +1,25 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 7447f0296a52a274295eab7633192934, type: 3}
+  m_Name: N_OP_Combo_UpAir
+  m_EditorClassIdentifier: 
+  nodeId: N_OP_Combo_UpAir
+  displayName: 上挑派生
+  description: 解锁普攻连段上挑分支。释放操作：连段中按上方向加攻击键触发上挑。
+  defaultUnlocked: 0
+  prerequisites:
+  - {fileID: 11400000, guid: e0ef7a6920dacff4ca963c7a3d975b02, type: 2}
+  unlockedSkills: []
+  unlockedLightCombos: []
+  passiveRuntimeTags: []
+  unlockedBranchOptions:
+  - {fileID: 11400000, guid: d2d077a8ec923d445813784400280a90, type: 2}
